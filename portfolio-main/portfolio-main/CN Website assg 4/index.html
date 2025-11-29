@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ishwari Kamble - Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-7">
+                    <div class="hero-badge animate__animated animate__fadeInDown">CS-AIML STUDENT AT VIT PUNE</div>
+                    <h1 class="hero-title animate__animated animate__fadeInDown">
+                        Ishwari Kamble
+                    </h1>
+                    <div class="hero-contact animate__animated animate__fadeIn animate__delay-1s">
+                        <a href="mailto:ishwari.kamble23@vit.edu" class="contact-item">
+                            <i class="fas fa-envelope"></i> ishwari.kamble23@vit.edu
+                        </a>
+                        <a href="tel:8169441721" class="contact-item">
+                            <i class="fas fa-phone"></i> 8169441721
+                        </a>
+                        <a href="https://www.linkedin.com/in/ishwarik07/" target="_blank" class="contact-item">
+                            <i class="fab fa-linkedin"></i> LinkedIn
+                        </a>
+                    </div>
+                    <p class="hero-description animate__animated animate__fadeInUp animate__delay-2s">
+                        Third-year B.Tech Computer Science student with a specialization in Artificial Intelligence and Machine Learning at Vishwakarma Institute of Technology, Pune.
+                    </p>
+                    
+                    <!-- Skills Section -->
+                    <div class="hero-skills animate__animated animate__fadeInUp animate__delay-2s">
+                        <div class="skill-item">
+                            <i class="fas fa-brain"></i>
+                            <span>Machine Learning</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-robot"></i>
+                            <span>Artificial Intelligence</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>Programming</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>Data Science</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="hero-visual animate__animated animate__zoomIn animate__delay-1s">
+                        <div class="hexagon-container">
+                            <div class="hexagon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div class="hexagon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="hexagon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="hexagon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <div class="hexagon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="hexagon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2 class="animate__animated animate__fadeIn">About Me</h2>
+                <div class="title-bar animate__animated animate__fadeIn animate__delay-1s"></div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="about-content">
+                        <p class="lead">
+                            I am a passionate and dedicated Third-year B.Tech Computer Science student with a specialization in Artificial Intelligence and Machine Learning at Vishwakarma Institute of Technology, Pune. I am actively engaged in both technical and non-technical events, with a strong passion for programming and AI/ML.
+                        </p>
+                        <p>
+                            Currently, I am working on a variety of AI and machine learning projects to further strengthen my technical skills and contribute to innovative solutions in the field. My academic journey has been marked by consistent performance and a commitment to excellence.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Projects Section -->
+    <section id="academic-projects" class="py-5 bg-light">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2 class="animate__animated animate__fadeIn">Academic Projects</h2>
+                <div class="title-bar animate__animated animate__fadeIn animate__delay-1s"></div>
+            </div>
+            
+            <!-- Project Tabs -->
+            <ul class="nav nav-pills mb-4 justify-content-center" id="academicProjectTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="edi-tab" data-bs-toggle="pill" data-bs-target="#edi" type="button" role="tab" aria-controls="edi" aria-selected="true">
+                        <i class="fas fa-robot me-2"></i>EDI
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="dt-tab" data-bs-toggle="pill" data-bs-target="#dt" type="button" role="tab" aria-controls="dt" aria-selected="false">
+                        <i class="fas fa-file-alt me-2"></i>DT
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="course-projects-tab" data-bs-toggle="pill" data-bs-target="#course-projects" type="button" role="tab" aria-controls="course-projects" aria-selected="false">
+                        <i class="fas fa-project-diagram me-2"></i>Course Projects
+                    </button>
+                </li>
+            </ul>
+            
+            <div class="tab-content" id="academicProjectTabsContent">
+                <!-- EDI Tab -->
+                <div class="tab-pane fade show active" id="edi" role="tabpanel" aria-labelledby="edi-tab">
+                    <div class="row">
+                        <div class="col-md-12 mb-4">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-chart-line project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">AI Powered Finance and Loan Optimization Advisor</h4>
+                                            <p class="card-text">An innovative system that leverages artificial intelligence to provide personalized financial advice and optimize loan options based on individual profiles and market conditions.</p>
+                                            <p class="card-text"><strong>Guide:</strong> Prof. Madhuri Barhate</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Artificial Intelligence</span>
+                                                <span class="tech-tag">Machine Learning</span>
+                                                <span class="tech-tag">Financial Analytics</span>
+                                                <span class="tech-tag">Optimization Algorithms</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- DT Tab -->
+                <div class="tab-pane fade" id="dt" role="tabpanel" aria-labelledby="dt-tab">
+                    <div class="row">
+                        <div class="col-md-12 mb-4">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-file-contract project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">Research Paper Publication</h4>
+                                            <p class="card-text">Currently working on a research paper that applies design thinking principles to solve complex problems in the field of computer science and artificial intelligence.</p>
+                                            <p class="card-text"><strong>Status:</strong> In Progress</p>
+                                            <p class="card-text"><strong>Guide:</strong> Prof. Gajanan Gambhire</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Research</span>
+                                                <span class="tech-tag">Design Thinking</span>
+                                                <span class="tech-tag">Publication</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Course Projects Tab -->
+                <div class="tab-pane fade" id="course-projects" role="tabpanel" aria-labelledby="course-projects-tab">
+                    <!-- Sub-tabs for Course Projects -->
+                    <ul class="nav nav-pills mb-4" id="courseProjectTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="cn-tab" data-bs-toggle="pill" data-bs-target="#cn" type="button" role="tab" aria-controls="cn" aria-selected="true">
+                                CN
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="daa-tab" data-bs-toggle="pill" data-bs-target="#daa" type="button" role="tab" aria-controls="daa" aria-selected="false">
+                                DAA
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="cc-tab" data-bs-toggle="pill" data-bs-target="#cc" type="button" role="tab" aria-controls="cc" aria-selected="false">
+                                CC
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="ml-tab" data-bs-toggle="pill" data-bs-target="#ml" type="button" role="tab" aria-controls="ml" aria-selected="false">
+                                ML
+                            </button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content" id="courseProjectTabsContent">
+                        <!-- CN Project -->
+                        <div class="tab-pane fade show active" id="cn" role="tabpanel" aria-labelledby="cn-tab">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-network-wired project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">Job Connect Website</h4>
+                                            <p class="card-text">A web platform that connects job seekers with potential employers, featuring advanced search capabilities, profile management, and application tracking.</p>
+                                            <p class="card-text"><strong>Guide:</strong> Prof. Vijay Rathod</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Web Development</span>
+                                                <span class="tech-tag">Networking</span>
+                                                <span class="tech-tag">Database Management</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- DAA Project -->
+                        <div class="tab-pane fade" id="daa" role="tabpanel" aria-labelledby="daa-tab">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-chess project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">Knight Tour Algorithm Implementation</h4>
+                                            <p class="card-text">An implementation of the classic Knight's Tour problem using various algorithmic approaches to find a sequence of moves for a knight on a chessboard such that it visits every square exactly once.</p>
+                                            <p class="card-text"><strong>Guide:</strong> Prof. Ravishankar</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Algorithm Design</span>
+                                                <span class="tech-tag">Backtracking</span>
+                                                <span class="tech-tag">Optimization</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CC Project -->
+                        <div class="tab-pane fade" id="cc" role="tabpanel" aria-labelledby="cc-tab">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-server project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">Hadoop Installation and Setup</h4>
+                                            <p class="card-text">A comprehensive project involving the installation, configuration, and optimization of Hadoop ecosystem to process and analyze large datasets in a distributed computing environment.</p>
+                                            <p class="card-text"><strong>Guide:</strong> Prof. Ashelesha Sawant</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Big Data</span>
+                                                <span class="tech-tag">Hadoop</span>
+                                                <span class="tech-tag">Distributed Computing</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ML Project -->
+                        <div class="tab-pane fade" id="ml" role="tabpanel" aria-labelledby="ml-tab">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-shopping-cart project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">E-commerce System</h4>
+                                            <p class="card-text">Development of an e-commerce platform with machine learning integration for personalized recommendations, demand forecasting, and customer behavior analysis.</p>
+                                            <p class="card-text"><strong>Guide:</strong> Prof. Kalyani Ghuge</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Machine Learning</span>
+                                                <span class="tech-tag">E-commerce</span>
+                                                <span class="tech-tag">Recommendation Systems</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2 class="animate__animated animate__fadeIn">Additional Projects</h2>
+                <div class="title-bar animate__animated animate__fadeIn animate__delay-1s"></div>
+            </div>
+            
+            <!-- Project Tabs -->
+            <ul class="nav nav-pills mb-4 justify-content-center" id="projectTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="sy1-tab" data-bs-toggle="pill" data-bs-target="#sy1" type="button" role="tab" aria-controls="sy1" aria-selected="true">
+                        SY Sem 1
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="sy2-tab" data-bs-toggle="pill" data-bs-target="#sy2" type="button" role="tab" aria-controls="sy2" aria-selected="false">
+                        SY Sem 2
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="other-tab" data-bs-toggle="pill" data-bs-target="#other" type="button" role="tab" aria-controls="other" aria-selected="false">
+                        Other Projects
+                    </button>
+                </li>
+            </ul>
+            
+            <div class="tab-content" id="projectTabsContent">
+                <!-- SY Sem 1 Projects -->
+                <div class="tab-pane fade show active" id="sy1" role="tabpanel" aria-labelledby="sy1-tab">
+                    <div class="row">
+                        <div class="col-md-12 mb-4">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-seedling project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">Dataset generation and Website for farming tool supply chain management using ML</h4>
+                                            <p class="card-text">Developed a comprehensive system for managing the supply chain of farming tools, incorporating machine learning algorithms for demand prediction and optimization.</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Machine Learning</span>
+                                                <span class="tech-tag">Web Development</span>
+                                                <span class="tech-tag">Supply Chain</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12 mb-4">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-newspaper project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">Research Paper published in International Conference on Smart Computing and Artificial Intelligence (ICSCAI 2025)</h4>
+                                            <p class="card-text">Authored and published a research paper in the International Conference on Smart Computing and Artificial Intelligence, contributing to the academic community.</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Research</span>
+                                                <span class="tech-tag">Publication</span>
+                                                <span class="tech-tag">Academic</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SY Sem 2 Projects -->
+                <div class="tab-pane fade" id="sy2" role="tabpanel" aria-labelledby="sy2-tab">
+                    <div class="row">
+                        <div class="col-md-12 mb-4">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-bolt project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">Electricity Theft Detection and Predictive Maintenance</h4>
+                                            <p class="card-text">Developed a system to detect electricity theft using machine learning algorithms and implemented predictive maintenance to prevent power outages.</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Machine Learning</span>
+                                                <span class="tech-tag">Predictive Analytics</span>
+                                                <span class="tech-tag">Energy</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Other Projects -->
+                <div class="tab-pane fade" id="other" role="tabpanel" aria-labelledby="other-tab">
+                    <div class="row">
+                        <div class="col-md-12 mb-4">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-balance-scale project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">AI-Powered Legal Chatbot</h4>
+                                            <p class="card-text">Developed an AI-powered Legal Chatbot using RAG with TF-IDF, Hugging Face LLMs, Gen AI, Deep Learning, NLP and Data Analytics capable of answering legal questions based on Indian Penal Code data.</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">NLP</span>
+                                                <span class="tech-tag">Deep Learning</span>
+                                                <span class="tech-tag">RAG</span>
+                                                <span class="tech-tag">Hugging Face</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12 mb-4">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-cube project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">Rubix-Cube-Solver</h4>
+                                            <p class="card-text">A Streamlit app where users upload cube face images, colors are auto-detected, and the kociemba algorithm generates efficient step-by-step solutions.</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Streamlit</span>
+                                                <span class="tech-tag">Computer Vision</span>
+                                                <span class="tech-tag">Algorithm</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12 mb-4">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-map-marked-alt project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">Crime Hotspot Detection & Safer Routing (ML + Web App)</h4>
+                                            <p class="card-text">Built a full-stack web app to detect crime hotspots using K-Means on real datasets, with a FastAPI backend and React JavaScript, Leaflet.js, HTML, CSS frontend for interactive maps, day/night analysis, and safer route planning.</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Machine Learning</span>
+                                                <span class="tech-tag">FastAPI</span>
+                                                <span class="tech-tag">React</span>
+                                                <span class="tech-tag">Leaflet.js</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12 mb-4">
+                            <div class="card project-card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-2 text-center">
+                                            <i class="fas fa-shopping-cart project-icon"></i>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <h4 class="card-title">E-commerce Optimization System</h4>
+                                            <p class="card-text">Developed an AI/ML solution with KNN + cosine similarity for recommendations, ARIMA/SARIMA for dynamic pricing, Random Forest Regressor for demand forecasting, and visual search to boost customer experience and business performance.</p>
+                                            <div class="mt-2">
+                                                <span class="tech-tag">Machine Learning</span>
+                                                <span class="tech-tag">Recommendation Systems</span>
+                                                <span class="tech-tag">Time Series Analysis</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extra-Curricular Section -->
+    <section id="extracurricular" class="py-5 bg-light">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2 class="animate__animated animate__fadeIn">Extra-Curricular Activities</h2>
+                <div class="title-bar animate__animated animate__fadeIn animate__delay-1s"></div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-icon">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h4>Social Welfare Volunteer</h4>
+                                <p>Volunteered in Social Welfare and Development committee of college to provide voting rights and IDs to more than 30 people in my reach.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h4>Fest Volunteer & Coordinator</h4>
+                                <p>Volunteered in fests as a Database Volunteer (FY) and Coordinator (SY) to manage the database under EPEC (Event Planning and Execution Committee) VIT Pune.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h4>Event Coordinator - CodeFlix 2025</h4>
+                                <p>Successfully conducted the event CodeFlix 2025 executed by Computer Society of India (CSI) as an AIML Coordinator.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-icon">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h4>AIML Secretary - CSI</h4>
+                                <p>Currently working in Computer Society of India (CSI) as an AIML Secretary.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2 class="animate__animated animate__fadeIn">Certifications</h2>
+                <div class="title-bar animate__animated animate__fadeIn animate__delay-1s"></div>
+            </div>
+            
+            <!-- Certifications -->
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="certification-card">
+                                <div class="certification-icon">
+                                    <i class="fas fa-certificate"></i>
+                                </div>
+                                <div class="certification-content">
+                                    <h4>Introduction to Artificial Intelligence</h4>
+                                    <p>by Infosys</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="certification-card">
+                                <div class="certification-icon">
+                                    <i class="fas fa-chart-bar"></i>
+                                </div>
+                                <div class="certification-content">
+                                    <h4>Data Analytics Virtual Experience</h4>
+                                    <p>by Deloitte Australia on @Forage</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="certification-card">
+                                <div class="certification-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="certification-content">
+                                    <h4>Complete Data Science Bootcamp</h4>
+                                    <p>by Udemy (Machine Learning, DL, NLP)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="certification-card">
+                                <div class="certification-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <div class="certification-content">
+                                    <h4>Machine Learning and Data Science</h4>
+                                    <p>Specialized Training Program</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-5 bg-light">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2 class="animate__animated animate__fadeIn">Education</h2>
+                <div class="title-bar animate__animated animate__fadeIn animate__delay-1s"></div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="education-timeline">
+                        <div class="education-item">
+                            <div class="education-icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div class="education-content">
+                                <h4>B.Tech Computer Science with AI & ML</h4>
+                                <h5>Vishwakarma Institute of Technology, Pune</h5>
+                                <p class="period">2023-2027</p>
+                                <p><strong>GPA:</strong> 8.27/10</p>
+                            </div>
+                        </div>
+                        <div class="education-item">
+                            <div class="education-icon">
+                                <i class="fas fa-school"></i>
+                            </div>
+                            <div class="education-content">
+                                <h4>Higher Secondary Certificate (HSC)</h4>
+                                <p class="period">Score: 84%</p>
+                            </div>
+                        </div>
+                        <div class="education-item">
+                            <div class="education-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <div class="education-content">
+                                <h4>Secondary School Certificate (SSC)</h4>
+                                <p class="period">Score: 95.8%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="footer-logo">
+                        <h2>Ishwari Kamble</h2>
+                        <p>CS-AIML Student at VIT Pune</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="mailto:ishwari.kamble23@vit.edu" class="social-icon"><i class="fas fa-envelope"></i></a>
+                        <a href="tel:8169441721" class="social-icon"><i class="fas fa-phone"></i></a>
+                        <a href="https://www.linkedin.com/in/ishwarik07/" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <div class="footer-copyright">
+                        <p>&copy; 2023 Ishwari Kamble. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
